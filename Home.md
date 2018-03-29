@@ -1,7 +1,7 @@
 # Welcome to the managing-employees wiki!
 
 ## Plan
-1. [Software development. Methodology. Practice](#Software development. Methodology. Practice)
+1. [Software development. Methodology. Practice](#software-development-methodology-practice)
 2. Terms of Reference
 3. Prototypes development
 4. Design development
